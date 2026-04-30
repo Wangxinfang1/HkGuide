@@ -18,7 +18,7 @@
 2. 打开 PowerShell，进入项目目录：
 
 ```powershell
-cd e:\Hku_course\Ecom7001\project_HKGuide
+cd e:\Hku_course\Ecom7001\HKGuide
 ```
 
 3. 安装依赖：
