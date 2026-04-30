@@ -1,0 +1,10 @@
+{
+  "name": "HKGuide",
+  "short_name": "HKGuide",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f2ea",
+  "theme_color": "#176b5d",
+  "icons": []
+}
+
